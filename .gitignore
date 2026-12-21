@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+render/
+saida/
+qa/
+audio/
+logs/
+marca.json
+fonts/*.ttf

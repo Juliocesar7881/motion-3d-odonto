@@ -1,0 +1,9 @@
+{
+ "id": "exemplo-implante",
+ "lingua": "pt",
+ "cena": "implante_unitario",
+ "dur": 32,
+ "amostras": 24,
+ "musica": {"tom": "D", "bpm": 92},
+ "titulo": "Implante dentário em 3D"
+}
